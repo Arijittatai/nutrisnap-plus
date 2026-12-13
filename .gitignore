@@ -225,3 +225,4 @@ __marimo__/
 backend/models
 *.pt
 *.pth
+!backend/best.pt
