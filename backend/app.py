@@ -170,7 +170,7 @@ def process_image(image: Image.Image):
         return None, []
 
     # Run YOLO inference directly on PIL image
-    results = model.predict(source=image, conf=0.25, iou=0.45, verbose=False)
+    results = model.predict(source=image, conf=0.25, imgsz=320, iou=0.45, verbose=False)
     detections = []
 
     # Draw on a copy
