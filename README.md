@@ -16,3 +16,11 @@ Upload a food photo, get the dish name, bounding box and nutrition info.
 cd backend
 pip install -r requirements.txt
 python app.py
+## Team
+This is a B.Tech (CSBS) major project at Sister Nivedita University, Kolkata,
+under the supervision of Dr. Soma Dutta.
+
+- Ashis Kumar Prasad
+- Arya Dutta
+- Arijit Gantait
+- Nahaz Hassan Gazi
