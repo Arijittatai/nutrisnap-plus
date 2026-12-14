@@ -6,6 +6,8 @@ Upload a food photo, get the dish name, bounding box and nutrition info.
 **Live demo:** https://nutrisnap-plus.onrender.com
 (free hosting, first load may take ~1 minute)
 
+![NutriSnap+ demo](screenshots/demo.png)
+
 ## Tech
 - YOLO object detection (98 food classes)
 - Flask + Gunicorn backend
